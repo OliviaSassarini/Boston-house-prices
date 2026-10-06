@@ -1,7 +1,7 @@
 # Boston-house-prices
 Regression model predicting Boston house prices using socioeconomic, structural, and environmental features.
 
-This project builds and compares Linear Regression and Random Forest models to predict median house prices in Boston. The dataset comes from Kaggle, "Boston House Prices-Advanced Regression Techniques".
+This project builds and compares Linear Regression and Random Forest models to predict furture median house prices in Boston. The dataset comes from Kaggle, "Boston House Prices-Advanced Regression Techniques".
 
 <h3>Dataset</h3>
 

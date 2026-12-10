@@ -16,7 +16,7 @@ The dataset contains 506 rows and multiple features.
 
 **PTRATIO** — pupil–teacher ratio
 
-**B** — demographic index
+**B** — removed: it was derived from the share of Black residents in each town, so it encodes race into house-price predictions.
 
 **RM** — average number of rooms
 

@@ -5,6 +5,9 @@ library(readr)
 # Importing the Boston Housing dataset from desktop
 boston <- read_csv("~/Desktop/CV projects/boston.csv")
 
+# Drop B: it was built from the share of Black residents in each town, so it encodes race into house prices
+boston <- boston %>% select(-B)
+
 # Helpful for a quick manual inspection of structure and values
 View(boston)
 
